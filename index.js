@@ -46,3 +46,13 @@ function resetScore() {
     homeStoreEl.textContent = homeScore
     awayStoreEl.textContent = awayScore
 }
+
+homeScoreBtnOne.addEventListener("click", increaseHomeScoreOne)
+homeScoreBtnTwo.addEventListener("click", increaseHomeScoreTwo)
+homeScoreBtnThree.addEventListener("click", increaseHomeScoreThree)
+
+awayScoreBtnOne.addEventListener("click", increaseAwayScoreOne)
+awayScoreBtnTwo.addEventListener("click", increaseAwayScoreTwo)
+awayScoreBtnThree.addEventListener("click", increaseAwayScoreThree)
+
+document.getElementById("reset").addEventListener("click", resetScore)
